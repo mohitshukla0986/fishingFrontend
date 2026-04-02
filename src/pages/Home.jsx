@@ -24,7 +24,7 @@ function Home() {
     setMessage('')
 
     try {
-      const res = await axios.post('http://localhost:3000/api/auth/login', formData)
+      const res = await axios.post('https://fishingbackend-4.onrender.com/api/auth/login', formData)
       setMessage(res.data.message)
       console.log('Response:', res.data)
     } catch (error) {
